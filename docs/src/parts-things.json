@@ -1,0 +1,63 @@
+{
+  "margin": 56,
+  "layout": {
+    "type": "col",
+    "align": "left",
+    "gap": 40,
+    "items": [
+      {"type": "text", "text": "物", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 7,
+        "gap": 52,
+        "row_gap": 54,
+        "items": [
+          {"type": "document", "scale": 0.95, "caption": "document\n書類"},
+          {"type": "documents", "scale": 0.95, "caption": "documents\n書類の束"},
+          {"type": "book", "scale": 0.95, "caption": "book\n本"},
+          {"type": "books", "scale": 0.95, "caption": "books\n本の山"},
+          {"type": "pencil", "scale": 0.95, "caption": "pencil\nえんぴつ"},
+          {"type": "memo", "scale": 0.95, "caption": "memo\nメモ"},
+          {"type": "key", "scale": 0.95, "caption": "key\n鍵"},
+          {"type": "lock", "scale": 0.95, "caption": "lock\n錠"},
+          {"type": "magnifier", "scale": 0.95, "caption": "magnifier\n虫めがね"},
+          {"type": "package", "scale": 0.95, "caption": "package\n荷物"},
+          {"type": "gift", "scale": 0.95, "caption": "gift\nプレゼント"},
+          {"type": "clock", "scale": 0.95, "caption": "clock\n時計"},
+          {"type": "alarm", "scale": 0.95, "caption": "alarm\n目覚まし時計"},
+          {"type": "calendar", "scale": 0.95, "caption": "calendar\nカレンダー"},
+          {"type": "gear", "scale": 0.95, "caption": "gear\n歯車"},
+          {"type": "mail", "scale": 0.95, "caption": "mail\nメール"},
+          {"type": "plane", "scale": 0.95, "caption": "plane\n紙飛行機"},
+          {"type": "folder", "scale": 0.95, "caption": "folder\nフォルダ"},
+          {"type": "database", "scale": 0.95, "caption": "database\nデータベース"},
+          {"type": "monitor", "scale": 0.95, "caption": "monitor\nモニター"},
+          {"type": "browser", "scale": 0.95, "caption": "browser\nブラウザ"},
+          {"type": "chart", "scale": 0.95, "caption": "chart\nグラフ"},
+          {"type": "coin", "scale": 0.95, "caption": "coin\nお金"},
+          {"type": "cup", "scale": 0.95, "caption": "cup\nコーヒー"},
+          {"type": "bag", "scale": 0.95, "caption": "bag\nかばん"},
+          {"type": "cart", "scale": 0.95, "caption": "cart\n買い物かご"},
+          {"type": "flag", "scale": 0.95, "caption": "flag\n旗"},
+          {"type": "star", "scale": 0.95, "caption": "star\n星"},
+          {"type": "heart", "scale": 0.95, "caption": "heart\nハート"},
+          {"type": "bell", "scale": 0.95, "caption": "bell\nベル"},
+          {"type": "camera", "scale": 0.95, "caption": "camera\nカメラ"},
+          {"type": "mic", "scale": 0.95, "caption": "mic\nマイク"},
+          {"type": "trash", "scale": 0.95, "caption": "trash\nゴミ箱"},
+          {"type": "tools", "scale": 0.95, "caption": "tools\n道具"},
+          {"type": "brain", "scale": 0.95, "caption": "brain\n頭の中"},
+          {"type": "desk", "scale": 0.95, "caption": "desk\n机"},
+          {"type": "chair", "scale": 0.95, "caption": "chair\nいす"},
+          {"type": "shelf", "scale": 0.95, "caption": "shelf\n棚"},
+          {"type": "rocket", "scale": 0.95, "caption": "rocket\nロケット"},
+          {"type": "car", "scale": 0.95, "caption": "car\n車"},
+          {"type": "truck", "scale": 0.95, "caption": "truck\nトラック"},
+          {"type": "ball", "scale": 0.95, "caption": "ball\nボール"},
+          {"type": "onigiri", "scale": 0.95, "caption": "onigiri\nおにぎり"},
+          {"type": "faucet", "scale": 0.95, "caption": "faucet\n蛇口"}
+        ]
+      }
+    ]
+  }
+}

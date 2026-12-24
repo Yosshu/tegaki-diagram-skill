@@ -1,0 +1,63 @@
+{
+  "margin": 56,
+  "layout": {
+    "type": "col",
+    "align": "left",
+    "gap": 40,
+    "items": [
+      {"type": "text", "text": "図形", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 5,
+        "gap": 76,
+        "row_gap": 54,
+        "items": [
+          {"type": "box", "text": "四角", "caption": "box"},
+          {"type": "ellipse", "text": "丸", "caption": "ellipse"},
+          {"type": "circle", "text": "真丸", "w": 130, "caption": "circle"},
+          {"type": "diamond", "text": "分岐", "caption": "diamond"},
+          {"type": "note", "text": "付箋", "caption": "note"},
+          {"type": "bubble", "text": "吹き出し", "caption": "bubble"},
+          {"type": "thought", "text": "考え中", "caption": "thought"},
+          {"type": "group", "items": [{"type": "text", "text": "囲み"}], "caption": "group"},
+          {"type": "text", "text": "文字", "caption": "text"},
+          {"type": "text", "text": "下線", "underline": true, "caption": "underline"}
+        ]
+      },
+      {"type": "line"},
+      {"type": "text", "text": "画面のラフ", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 5,
+        "gap": 56,
+        "row_gap": 54,
+        "items": [
+          {"type": "window", "title": "", "items": [{"type": "lines", "w": 180}], "caption": "window"},
+          {"type": "screen", "items": [{"type": "lines", "w": 90}], "caption": "screen"},
+          {"type": "button", "text": "送信", "caption": "button"},
+          {"type": "input", "text": "名前", "caption": "input"},
+          {"type": "image", "w": 140, "h": 100, "caption": "image"}
+        ]
+      },
+      {"type": "line"},
+      {"type": "text", "text": "矢印と太さ", "size": 52, "strong": true},
+      {
+        "type": "row",
+        "gap": 196,
+        "items": [
+          {"type": "box", "text": "A", "id": "a"},
+          {"type": "box", "text": "B", "id": "b"},
+          {"type": "box", "text": "C", "id": "c"},
+          {"type": "box", "text": "D", "id": "d"},
+          {"type": "box", "text": "E", "id": "e", "strong": true}
+        ]
+      }
+    ]
+  },
+  "links": [
+    {"from": "a", "to": "b", "label": "ふつう"},
+    {"from": "b", "to": "c", "label": "dash", "dash": true},
+    {"from": "c", "to": "d", "label": "both", "both": true},
+    {"from": "d", "to": "e", "label": "strong"}
+  ]
+}

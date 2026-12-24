@@ -1,0 +1,51 @@
+{
+  "_memo": "README のメイン画像。カリカリが、鉛筆 1 本で全部を描いている場面",
+  "margin": 60,
+  "define": {
+    "描くカリカリ": {
+      "draw": [
+        {"part": "kari", "pose": "point", "mood": "happy", "flip": true, "at": [0, 0]},
+        {"part": "pencil", "at": [-60, 14], "scale": 1.5, "rotate": 14},
+        {"ellipse": [-69, 42, 11, 10]}
+      ]
+    },
+    "図の紙": {
+      "draw": [
+        {"line": [[-58, 60], [-84, 142]]},
+        {"line": [[58, 60], [84, 142]]},
+        {"rect": [-140, -92, 280, 166], "round": 8},
+        {"rect": [-118, -64, 66, 44], "round": 9},
+        {"text": "?", "at": [-85, -42], "size": 30},
+        {"curve": [[-44, -42], [-24, -50], [-6, -43]]},
+        {"curve": [[-17, -56], [-5, -43], [-19, -36]]},
+        {"part": "bulb", "at": [34, -40], "scale": 0.55},
+        {"curve": [[68, -26], [86, -12], [84, 8]]},
+        {"curve": [[74, 0], [84, 10], [96, 1]]},
+        {"part": "star", "at": [80, 40], "scale": 0.52},
+        {"line": [[-112, 18], [-22, 18]], "thin": true},
+        {"line": [[-112, 34], [-34, 34]], "thin": true},
+        {"line": [[-112, 50], [-60, 50]], "thin": true}
+      ]
+    }
+  },
+  "layout": {
+    "type": "col",
+    "gap": 30,
+    "items": [
+      {"type": "text", "text": "tegaki-diagram", "size": 124},
+      {"type": "text", "text": "AIの考えを、鉛筆の図に。", "size": 46},
+      {
+        "type": "free",
+        "items": [
+          {"draw": [{"line": [[-655, 0], [383, 0]], "wobble": 1.2}], "at": [-136, 0]},
+          {"type": "tree", "at": [-572, 0], "anchor": "bottom", "scale": 1.35},
+          {"type": "person", "at": [-398, 0], "anchor": "bottom", "says": "図にして"},
+          {"type": "robot", "at": [-198, 0], "anchor": "bottom", "pose": "stand", "mood": "happy", "scale": 1.05},
+          {"type": "cat", "at": [-40, 0], "anchor": "bottom", "scale": 0.78},
+          {"type": "図の紙", "at": [190, 0], "anchor": "bottom", "scale": 1.08},
+          {"type": "描くカリカリ", "at": [540, 8], "anchor": "bottom", "scale": 1.75}
+        ]
+      }
+    ]
+  }
+}

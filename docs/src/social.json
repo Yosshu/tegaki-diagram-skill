@@ -1,0 +1,50 @@
+{
+  "_memo": "共有用の画像（1280×640）。GitHub の Settings → General → Social preview に登録する",
+  "size": "1280x640",
+  "margin": 56,
+  "define": {
+    "描くカリカリ": {
+      "draw": [
+        {"part": "kari", "pose": "point", "mood": "happy", "flip": true, "at": [0, 0]},
+        {"part": "pencil", "at": [-60, 14], "scale": 1.5, "rotate": 14},
+        {"ellipse": [-69, 42, 11, 10]}
+      ]
+    },
+    "図の紙": {
+      "draw": [
+        {"line": [[-58, 60], [-84, 142]]},
+        {"line": [[58, 60], [84, 142]]},
+        {"rect": [-140, -92, 280, 166], "round": 8},
+        {"rect": [-118, -64, 66, 44], "round": 9},
+        {"text": "?", "at": [-85, -42], "size": 30},
+        {"curve": [[-44, -42], [-24, -50], [-6, -43]]},
+        {"curve": [[-17, -56], [-5, -43], [-19, -36]]},
+        {"part": "bulb", "at": [34, -40], "scale": 0.55},
+        {"curve": [[68, -26], [86, -12], [84, 8]]},
+        {"curve": [[74, 0], [84, 10], [96, 1]]},
+        {"part": "star", "at": [80, 40], "scale": 0.52},
+        {"line": [[-112, 18], [-22, 18]], "thin": true},
+        {"line": [[-112, 34], [-34, 34]], "thin": true},
+        {"line": [[-112, 50], [-60, 50]], "thin": true}
+      ]
+    }
+  },
+  "layout": {
+    "type": "col",
+    "gap": 34,
+    "items": [
+      {"type": "text", "text": "tegaki-diagram", "size": 112},
+      {"type": "text", "text": "AIの考えを、鉛筆の図に。", "size": 46},
+      {
+        "type": "free",
+        "items": [
+          {"draw": [{"line": [[-440, 0], [251, 0]], "wobble": 1.2}], "at": [-94.5, 0]},
+          {"type": "person", "at": [-330, 0], "anchor": "bottom", "mood": "happy"},
+          {"type": "robot", "at": [-150, 0], "anchor": "bottom", "pose": "stand", "scale": 1.05},
+          {"type": "図の紙", "at": [66, 0], "anchor": "bottom", "scale": 0.95},
+          {"type": "描くカリカリ", "at": [408, 8], "anchor": "bottom", "scale": 1.75}
+        ]
+      }
+    ]
+  }
+}

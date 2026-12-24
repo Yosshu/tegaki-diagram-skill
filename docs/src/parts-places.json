@@ -1,0 +1,57 @@
+{
+  "margin": 56,
+  "layout": {
+    "type": "col",
+    "align": "left",
+    "gap": 40,
+    "items": [
+      {"type": "text", "text": "場所と自然", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 6,
+        "gap": 60,
+        "row_gap": 54,
+        "items": [
+          {"type": "house", "scale": 0.95, "caption": "house\n家"},
+          {"type": "shop", "scale": 0.95, "caption": "shop\n店"},
+          {"type": "school", "scale": 0.95, "caption": "school\n学校"},
+          {"type": "office", "scale": 0.95, "caption": "office\n会社"},
+          {"type": "hospital", "scale": 0.95, "caption": "hospital\n病院"},
+          {"type": "factory", "scale": 0.95, "caption": "factory\n工場"},
+          {"type": "tree", "scale": 0.95, "caption": "tree\n木"},
+          {"type": "plant", "scale": 0.95, "caption": "plant\n芽"},
+          {"type": "flower", "scale": 0.95, "caption": "flower\n花"},
+          {"type": "mountain", "scale": 0.95, "caption": "mountain\n山"},
+          {"type": "road", "scale": 0.95, "caption": "road\n道"},
+          {"type": "sun", "scale": 0.95, "caption": "sun\n太陽"},
+          {"type": "moon", "scale": 0.95, "caption": "moon\n月"},
+          {"type": "rain", "scale": 0.95, "caption": "rain\n雨"},
+          {"type": "sea", "scale": 0.95, "caption": "sea\n波"},
+          {"type": "globe", "scale": 0.95, "caption": "globe\n地球"}
+        ]
+      },
+      {"type": "line"},
+      {"type": "text", "text": "しるし", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 6,
+        "gap": 80,
+        "row_gap": 54,
+        "items": [
+          {"type": "check", "scale": 0.95, "caption": "check\nチェック"},
+          {"type": "cross", "scale": 0.95, "caption": "cross\nばつ"},
+          {"type": "maru", "scale": 0.95, "caption": "maru\nまる"},
+          {"type": "question", "scale": 0.95, "caption": "question\nはてな"},
+          {"type": "exclaim", "scale": 0.95, "caption": "exclaim\nびっくり"},
+          {"type": "burst", "scale": 0.95, "caption": "burst\nひらめき線"},
+          {"type": "sparkle", "scale": 0.95, "caption": "sparkle\nきらきら"},
+          {"type": "sweat", "scale": 0.95, "caption": "sweat\n汗"},
+          {"type": "zzz", "scale": 0.95, "caption": "zzz\nぐーぐー"},
+          {"type": "music", "scale": 0.95, "caption": "music\n音符"},
+          {"type": "waves", "scale": 0.95, "caption": "waves\n電波"},
+          {"type": "fire", "scale": 0.95, "caption": "fire\n火"}
+        ]
+      }
+    ]
+  }
+}

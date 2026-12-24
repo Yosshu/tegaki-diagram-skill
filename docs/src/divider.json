@@ -1,0 +1,10 @@
+{
+  "_memo": "README の区切り線。_dark があると、暗い画面用の白い鉛筆の絵も作る",
+  "_dark": true,
+  "background": "transparent",
+  "margin": 10,
+  "layout": {
+    "type": "free",
+    "items": [{"draw": [{"line": [[-330, 0], [248, 0]], "wobble": 1.3}], "at": [-41, 0]}, {"type": "pencil", "at": [262, -19], "scale": 0.42, "rotate": 6}]
+  }
+}

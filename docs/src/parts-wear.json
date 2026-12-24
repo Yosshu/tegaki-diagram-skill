@@ -1,0 +1,64 @@
+{
+  "margin": 56,
+  "layout": {
+    "type": "col",
+    "align": "left",
+    "gap": 40,
+    "items": [
+      {"type": "text", "text": "身に付ける物  wear", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 7,
+        "gap": 40,
+        "row_gap": 54,
+        "items": [
+          {"type": "person", "wear": "cap", "caption": "cap\n帽子"},
+          {"type": "person", "wear": "tie", "caption": "tie\nネクタイ"},
+          {"type": "person", "wear": "glasses", "caption": "glasses\nめがね"},
+          {"type": "person", "wear": "ribbon", "caption": "ribbon\nリボン"},
+          {"type": "person", "wear": "headphones", "caption": "headphones\nヘッドホン"},
+          {"type": "person", "wear": "headset", "caption": "headset\nヘッドセット"},
+          {"type": "person", "wear": "helmet", "caption": "helmet\nヘルメット"},
+          {"type": "person", "wear": "chef", "caption": "chef\nコック帽"},
+          {"type": "person", "wear": "crown", "caption": "crown\n王冠"},
+          {"type": "person", "wear": "straw", "caption": "straw\n麦わら帽子"},
+          {"type": "person", "wear": "grad", "caption": "grad\n角帽"},
+          {"type": "person", "wear": "scarf", "caption": "scarf\nマフラー"},
+          {"type": "person", "wear": "backpack", "caption": "backpack\nリュック"}
+        ]
+      },
+      {"type": "line"},
+      {"type": "text", "text": "持ち物  hold", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 6,
+        "gap": 64,
+        "row_gap": 54,
+        "items": [
+          {"type": "person", "hold": "book", "caption": "book\n本"},
+          {"type": "person", "hold": "key", "caption": "key\n鍵"},
+          {"type": "person", "hold": "magnifier", "caption": "magnifier\n虫めがね"},
+          {"type": "person", "hold": "flag", "caption": "flag\n旗"},
+          {"type": "person", "hold": "cup", "caption": "cup\nコーヒー"},
+          {"type": "person", "hold": "star", "caption": "star\n星"}
+        ]
+      },
+      {"type": "line"},
+      {"type": "text", "text": "しるし  mark", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 6,
+        "gap": 64,
+        "row_gap": 54,
+        "items": [
+          {"type": "person", "mark": "?", "mood": "think", "caption": "?"},
+          {"type": "person", "mark": "!", "mood": "surprise", "caption": "!"},
+          {"type": "person", "mark": "sweat", "mood": "trouble", "caption": "sweat"},
+          {"type": "person", "mark": "burst", "mood": "idea", "caption": "burst"},
+          {"type": "person", "mark": "music", "mood": "happy", "caption": "music"},
+          {"type": "person", "mark": "heart", "caption": "heart"}
+        ]
+      }
+    ]
+  }
+}

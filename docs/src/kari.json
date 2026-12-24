@@ -1,0 +1,11 @@
+{
+  "_memo": "README の「描いている子」",
+  "layout": {
+    "type": "row", "gap": 120, "align": "bottom",
+    "items": [
+      {"type": "kari", "scale": 1.25, "caption": "描く"},
+      {"type": "kari", "scale": 1.25, "hold": "magnifier", "caption": "見る"},
+      {"type": "kari", "scale": 1.25, "pose": "banzai", "mood": "happy", "caption": "できた！"}
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "_説明": "図の質感をまとめた設定ファイル。ここを変えるだけで、すべての図の線・文字・塗りが変わる。長さの単位は u（倍率 1 のときの 1px）。変えたあとは python scripts/build_docs.py で README の絵もまとめて描き直せる。",
+
+  "output": {
+    "_説明": "出力の倍率と余白",
+    "scale": 2.0,
+    "margin": 56,
+    "max_width": 1480
+  },
+
+  "pencil": {
+    "_説明": "鉛筆。color=黒鉛の色, normal=ふつうの太さ, strong=少し太いの倍率, shade=塗りの斜線や頬の太さの倍率",
+    "color": "#2f2f2f",
+    "normal": 3.1,
+    "strong": 1.45,
+    "shade": 0.62,
+    "darkness": 0.96
+  },
+
+  "wobble": {
+    "_説明": "ゆれ。amount=ゆれ幅, wave=ゆれの波の長さ（長いほどゆったり）, short=この長さより短い線はゆれを弱める",
+    "amount": 1.5,
+    "wave": 210,
+    "short": 170
+  },
+
+  "pressure": {
+    "_説明": "筆圧。width=太さの変化, dark=濃さの変化, wave=変化の波の長さ, taper=描き始めと終わりの細くなる長さ, tip=先の太さの割合, tip_dark=先の濃さの割合",
+    "width": 0.13,
+    "dark": 0.09,
+    "wave": 170,
+    "taper": 20,
+    "tip": 0.62,
+    "tip_dark": 0.66
+  },
+
+  "grain": {
+    "_説明": "かすれ。amount=かすれの強さ, size=紙のざらざらの細かさ, edge=線のふちほどかすれる度合い, soft=かすれの境目のやわらかさ, tone=線の中の濃淡むら",
+    "amount": 0.8,
+    "size": 0.7,
+    "edge": 0.46,
+    "soft": 0.3,
+    "tone": 0.12
+  },
+
+  "joint": {
+    "_説明": "囲む線のつなぎ目。closed/overlap/gap=割合, shift=横ずれ（線の太さの倍数）, over=重なりの長さ, open=すき間の長さ（どちらも線の太さの倍数）, small=この直径より小さい形は必ず閉じる",
+    "closed": 0.48,
+    "overlap": 0.34,
+    "gap": 0.18,
+    "shift": 0.75,
+    "over": [3.0, 7.5],
+    "open": [0.35, 0.8],
+    "small": 46
+  },
+
+  "shape": {
+    "_説明": "図形。radius=角の丸み, radius_vary=角ごとの丸みの差, bow=辺のふくらみ, round_vary=丸のゆがみ",
+    "radius": 20,
+    "radius_vary": 0.22,
+    "bow": 0.011,
+    "bow_max": 3.2,
+    "round_vary": 0.016
+  },
+
+  "arrow": {
+    "_説明": "矢印。bow=軸の曲がり, head=先の大きさ, gap=相手との間隔",
+    "bow": 0.085,
+    "head": 22,
+    "gap": 16
+  },
+
+  "hatch": {
+    "_説明": "塗りの斜線。angle=傾き, space=間隔, inset=輪郭からの離れ",
+    "angle": -62,
+    "space": 6.6,
+    "inset": 2.6
+  },
+
+  "text": {
+    "_説明": "文字。size=基本の大きさ, thin=線の太さ（文字の大きさに対する割合）, strong=少し太いの倍率, wide/flat=横と縦の倍率, round=角の丸め, kana=かなの大きさ, vary=字ごとの変化, space=字の間隔, solid=文字のかすれの弱さ, dense_thin=込み合う字を細くする割合, min_white=太くしたとき線の間に残る白がこれより狭い字は太くしない",
+    "size": 36,
+    "caption": 32,
+    "small": 28,
+    "title": 52,
+    "thin": 0.066,
+    "strong": 1.42,
+    "wide": 1.1,
+    "flat": 0.93,
+    "round": 3.6,
+    "kana": 0.9,
+    "vary": 1.0,
+    "space": 0.145,
+    "line": 1.36,
+    "solid": 0.06,
+    "dense_thin": 0.3,
+    "min_white": 1.55
+  }
+}

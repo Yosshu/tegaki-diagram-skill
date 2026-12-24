@@ -1,0 +1,31 @@
+{
+  "title": "tegaki-diagram の仕組み",
+  "layout": {
+    "type": "col", "gap": 40,
+    "items": [
+      {
+        "type": "row", "gap": 190,
+        "items": [
+          {"type": "person", "id": "you", "mood": "happy", "caption": "あなた"},
+          {"type": "robot", "id": "ai", "pose": "stand", "scale": 1.15, "says": "見て、直そう", "caption": "AIエージェント"},
+          {"type": "kari", "id": "script", "scale": 1.4, "strong": true, "caption": "描くスクリプト"}
+        ]
+      },
+      {
+        "type": "group", "id": "box", "title": "いつも同じ絵柄になるひみつ", "gap": 120,
+        "items": [
+          {"type": "pencil", "scale": 0.8, "caption": "鉛筆の線"},
+          {"type": "text", "text": "あア字", "size": 60, "caption": "1画ずつの文字"},
+          {"type": "cat", "scale": 0.72, "caption": "絵の部品"}
+        ]
+      }
+    ]
+  },
+  "links": [
+    {"from": "you", "to": "ai", "label": "図にして"},
+    {"from": "ai", "to": "you", "label": "PNG 1枚"},
+    {"from": "ai", "to": "script", "label": "JSON", "strong": false},
+    {"from": "script", "to": "ai", "label": "描いた図"},
+    {"from": "box", "to": "script", "strong": false}
+  ]
+}

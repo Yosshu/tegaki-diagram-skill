@@ -1,0 +1,50 @@
+{
+  "title": "RAMとストレージの違い",
+  "layout": {
+    "type": "col",
+    "gap": 50,
+    "items": [
+      {
+        "type": "row",
+        "gap": 240,
+        "align": "bottom",
+        "items": [
+          {
+            "type": "free",
+            "id": "ram",
+            "items": [
+              {"type": "person", "at": [0, -72], "anchor": "bottom", "scale": 1.3, "mood": "happy"},
+              {"at": [0, 0], "anchor": "bottom", "draw": [{"rect": [-122, -140, 244, 140], "outline": false}, {"line": [[-124, -62], [124, -62]]}]},
+              {"type": "desk", "at": [0, 0], "anchor": "bottom", "scale": 2.0},
+              {"type": "document", "at": [-104, -152], "anchor": "bottom", "scale": 0.7, "rotate": -4},
+              {"type": "book", "at": [0, -152], "anchor": "bottom", "scale": 0.56},
+              {"type": "cup", "at": [106, -152], "anchor": "bottom", "scale": 0.55}
+            ]
+          },
+          {"type": "shelf", "id": "storage", "scale": 2.6}
+        ]
+      },
+      {
+        "type": "row",
+        "gap": 110,
+        "align": "top",
+        "items": [
+          {
+            "type": "col",
+            "gap": 14,
+            "items": [{"type": "text", "text": "机 ＝ RAM", "size": 42, "strong": true}, {"type": "text", "text": "今使う物だけ広げる\nすぐ手がとどく\n電源を切ると片づく", "size": 34}]
+          },
+          {
+            "type": "col",
+            "gap": 14,
+            "items": [
+              {"type": "text", "text": "本棚 ＝ ストレージ", "size": 42, "strong": true},
+              {"type": "text", "text": "たくさんしまえる\n取りに行くぶん遅い\n電源を切っても残る", "size": 34}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "links": [{"from": "storage", "to": "ram", "label": "使うとき出す"}, {"from": "ram", "to": "storage", "label": "保存する"}]
+}

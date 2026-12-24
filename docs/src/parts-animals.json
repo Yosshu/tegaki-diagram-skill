@@ -1,0 +1,62 @@
+{
+  "margin": 56,
+  "layout": {
+    "type": "col",
+    "align": "left",
+    "gap": 40,
+    "items": [
+      {"type": "text", "text": "いきもの", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 8,
+        "gap": 44,
+        "row_gap": 54,
+        "items": [
+          {"type": "cat", "caption": "cat\nねこ"},
+          {"type": "dog", "caption": "dog\nいぬ"},
+          {"type": "bear", "caption": "bear\nくま"},
+          {"type": "bird", "caption": "bird\nとり"},
+          {"type": "rabbit", "caption": "rabbit\nうさぎ"},
+          {"type": "fish", "caption": "fish\nさかな"},
+          {"type": "penguin", "caption": "penguin\nペンギン"},
+          {"type": "frog", "caption": "frog\nかえる"}
+        ]
+      },
+      {"type": "line"},
+      {"type": "text", "text": "キャラクター", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 8,
+        "gap": 44,
+        "row_gap": 54,
+        "items": [
+          {"type": "kari", "caption": "kari\nカリカリ"},
+          {"type": "robot", "caption": "robot\nロボット"},
+          {"type": "ghost", "caption": "ghost\nおばけ"},
+          {"type": "pc", "caption": "pc\nパソコン"},
+          {"type": "phone", "caption": "phone\nスマホ"},
+          {"type": "bulb", "caption": "bulb\n電球"},
+          {"type": "server", "caption": "server\nサーバー"},
+          {"type": "cloud", "caption": "cloud\nクラウド"}
+        ]
+      },
+      {"type": "line"},
+      {"type": "text", "text": "組み合わせ", "size": 52, "strong": true},
+      {
+        "type": "grid",
+        "cols": 8,
+        "gap": 64,
+        "row_gap": 54,
+        "items": [
+          {"type": "kari", "pose": "banzai", "mood": "happy", "caption": "ポーズ"},
+          {"type": "bear", "wear": "tie", "caption": "身に付ける"},
+          {"type": "rabbit", "hold": "mail", "caption": "持たせる"},
+          {"type": "ghost", "wear": "cap", "mood": "wink", "caption": "帽子"},
+          {"type": "robot", "pose": "banzai", "mood": "happy", "caption": "ばんざい"},
+          {"type": "penguin", "says": "どうぞ", "caption": "話す"},
+          {"type": "dog", "mood": "surprise", "caption": "表情"}
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "title": "AIに仕事を頼む人の一日",
+  "layout": {
+    "type": "panels",
+    "cols": 2,
+    "items": [
+      {
+        "title": "朝",
+        "text": "書類が山もり…",
+        "items": [
+          {"type": "person", "at": [0, 0], "anchor": "bottom", "pose": "pc", "mood": "trouble", "mark": "sweat", "scale": 1.3, "thinks": "終わらない…"},
+          {"type": "books", "at": [-172, 0], "anchor": "bottom", "scale": 1.0},
+          {"type": "documents", "at": [-172, -82], "anchor": "bottom", "scale": 0.95},
+          {"type": "books", "at": [176, 0], "anchor": "bottom", "scale": 1.0, "flip": true},
+          {"type": "books", "at": [172, -82], "anchor": "bottom", "scale": 0.85}
+        ]
+      },
+      {
+        "title": "昼",
+        "text": "まとめてAIに頼む",
+        "items": [
+          {"type": "person", "at": [-118, 0], "anchor": "bottom", "hold": "documents", "says": "これお願い", "scale": 1.2},
+          {"type": "robot", "at": [128, 0], "anchor": "bottom", "pose": "wave", "mood": "happy", "says": "はーい", "scale": 1.1}
+        ]
+      },
+      {
+        "title": "午後",
+        "text": "できた物は自分で確かめる",
+        "items": [
+          {
+            "type": "robot",
+            "at": [-128, 0],
+            "anchor": "bottom",
+            "pose": "stand",
+            "mood": "surprise",
+            "hold": "document",
+            "hold_scale": 1.35,
+            "scale": 1.1
+          },
+          {"type": "person", "at": [116, 0], "anchor": "bottom", "hold": "magnifier", "flip": true, "mood": "focus", "says": "ここ違うよ", "scale": 1.2}
+        ]
+      },
+      {
+        "title": "夕方",
+        "text": "早く帰れた！",
+        "strong": true,
+        "items": [
+          {"type": "moon", "at": [150, -300], "scale": 0.7},
+          {"type": "person", "at": [-128, 0], "anchor": "bottom", "pose": "wave", "wear": "backpack", "mood": "happy", "says": "またね", "scale": 1.2},
+          {"type": "robot", "at": [140, 0], "anchor": "bottom", "pose": "wave", "mood": "wink", "scale": 1.1}
+        ]
+      }
+    ]
+  }
+}

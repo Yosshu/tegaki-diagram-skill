@@ -1,0 +1,38 @@
+{
+  "_memo": "README の「使い方」",
+  "margin": 44,
+  "define": {
+    "描き手": {
+      "draw": [
+        {"part": "robot", "pose": "stand", "at": [-78, 0], "scale": 1.05},
+        {"part": "kari", "at": [66, 38], "scale": 1.0}
+      ]
+    },
+    "受け取る人": {
+      "draw": [
+        {"part": "person", "pose": "hold", "mood": "happy", "at": [0, 0], "scale": 1.15},
+        {"part": "できた図", "at": [0, 93], "scale": 0.68}
+      ]
+    },
+    "できた図": {
+      "draw": [
+        {"rect": [-92, -66, 184, 132], "round": 7},
+        {"part": "bulb", "at": [-46, 0], "scale": 0.52},
+        {"curve": [[-14, 2], [4, -5], [22, 1]]},
+        {"curve": [[11, -10], [23, 1], [9, 9]]},
+        {"part": "star", "at": [54, 0], "scale": 0.55}
+      ]
+    }
+  },
+  "layout": {
+    "type": "row",
+    "gap": 120,
+    "align": "bottom",
+    "items": [
+      {"type": "person", "id": "ask", "pose": "phone", "says": "これ使って図にして", "caption": "① URLを貼って頼む"},
+      {"type": "描き手", "id": "draw", "caption": "② AIが読んで、描く"},
+      {"type": "受け取る人", "id": "get", "says": "なるほど！", "caption": "③ 図がとどく"}
+    ]
+  },
+  "links": [{"from": "ask", "to": "draw"}, {"from": "draw", "to": "get"}]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Webページが表示されるまで",
+  "layout": {
+    "type": "row", "wrap": 3, "gap": 110, "row_gap": 100,
+    "items": [
+      {"type": "person", "id": "you", "pose": "pc", "mood": "smile", "says": "これ見たい", "caption": "① URLを入れる"},
+      {"type": "book", "id": "dns", "caption": "② DNSで住所を調べる", "caption_wrap": 400},
+      {"type": "server", "id": "server", "caption": "③ サーバーに頼む"},
+      {"type": "documents", "id": "parts", "caption": "④ 材料がとどく"},
+      {"type": "browser", "id": "browser", "scale": 1.25, "strong": true, "caption": "⑤ 組み立てて表示"},
+      {"type": "person", "id": "done", "pose": "banzai", "caption": "見えた！"}
+    ]
+  },
+  "links": [
+    {"from": "you", "to": "dns"},
+    {"from": "dns", "to": "server", "label": "住所"},
+    {"from": "server", "to": "parts", "label": "HTMLと画像"},
+    {"from": "parts", "to": "browser"},
+    {"from": "browser", "to": "done"}
+  ]
+}
