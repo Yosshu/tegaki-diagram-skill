@@ -6,11 +6,12 @@
 >
 > 1. まず [SKILL.md](SKILL.md) を読んでください。
 > 2. **画像生成AIは使わず、必ず付属のスクリプトで描いてください。** 仕上げにも使いません。スクリプトを実行できないときは、描けないことを伝えてください。
-> 3. 取得から実行までは、次のとおりです。一時フォルダに置き、ユーザの作業中のリポジトリには入れません。
+> 3. 取得から実行までは、次のとおりです。一時フォルダに置き、ユーザのリポジトリには入れません。
 
 ```bash
-git clone --depth 1 https://github.com/Yosshu/tegaki-diagram-skill.git /tmp/tegaki-diagram-skill
-cd /tmp/tegaki-diagram-skill
+cd /tmp
+git clone --depth 1 https://github.com/Yosshu/tegaki-diagram-skill.git
+cd tegaki-diagram-skill
 python3 -m pip install -r requirements.txt   # numpy と pillow が無いときだけ
 python3 scripts/draw.py examples/web-page.json -o /tmp/test.png
 ```
